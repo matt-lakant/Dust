@@ -79,7 +79,7 @@ The response holds the YAML in `yamlContent`. The SupportTriage agent's sId is `
 | Skills | Yes (create, update) | `skills/`; same rule for deletions |
 | KB pages | Yes (create, update, delete) | `knowledge/`, own script, because Dust's action has no knowledge method |
 | Tool approval levels | No | `reference/tools/`; Dust has no API for them |
-| Triggers | No | `reference/triggers/`; Dust's API can only list and read triggers; a trigger belongs to its creator |
+| Triggers | No | Dust's API can only list and read triggers; a trigger belongs to its creator |
 | Frames (Support desk app) | No | `reference/frames/`; no export API; SupportTriage rebuilds it in each conversation |
 | Jira request types | No | `reference/jira/` |
 
