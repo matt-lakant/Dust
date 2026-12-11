@@ -84,3 +84,7 @@ The response holds the YAML in `yamlContent`. The SupportTriage agent's sId is `
 | Jira request types | No | `reference/jira/` |
 
 Details in `reference/README.md`.
+
+## License
+
+All rights reserved. This repository is public for reference only.
