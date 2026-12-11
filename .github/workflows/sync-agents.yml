@@ -1,0 +1,27 @@
+# Pushes the agent YAML files in agents/ to the Dust workspace.
+# Official action: https://github.com/dust-tt/dust-github-action (method upsert-agent-configs:
+# creates or updates each agent, matched by agent.handle).
+name: Sync agents to Dust
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "agents/**"
+  workflow_dispatch:
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Sync agent configurations
+        uses: dust-tt/dust-github-action@v0.4.0  # latest tag on 2026-12-08 (no v1 tag exists)
+        with:
+          method: upsert-agent-configs
+          workspace-id: ${{ vars.DUST_WORKSPACE_ID }}
+          api-key: ${{ secrets.DUST_API_KEY }}
+          region: EU
+          agent-configs: |
+            agents/*.yaml

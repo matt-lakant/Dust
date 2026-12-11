@@ -1,0 +1,30 @@
+# Pushes the custom skills in skills/ (one folder per skill, each with a SKILL.md) to the Dust workspace.
+# Official action: https://github.com/dust-tt/dust-github-action (method upsert-skills).
+# Runs only when a SKILL.md or a file next to it changes. Skills are matched by the name in SKILL.md.
+# availability: workspace_users makes the skills usable by every member (the support team), not only editors.
+name: Sync skills to Dust
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "skills/**/SKILL.md"
+      - "skills/*/**"
+  workflow_dispatch:
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Sync skills
+        uses: dust-tt/dust-github-action@v0.4.0  # latest tag on 2026-12-08 (no v1 tag exists)
+        with:
+          method: upsert-skills
+          workspace-id: ${{ vars.DUST_WORKSPACE_ID }}
+          api-key: ${{ secrets.DUST_API_KEY }}
+          region: EU
+          availability: workspace_users
+          editors: |
+            matt.cornet@lakant.com

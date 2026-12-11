@@ -1,0 +1,40 @@
+# Pushes the Support KB pages in knowledge/ to the Dust folder "Support KB" (Company Data space).
+# Dust's GitHub Action has no knowledge method, so this calls Dust's data source document API
+# (upsert and delete) through scripts/sync_knowledge.py. A page removed from knowledge/ is deleted in Dust.
+name: Sync knowledge to Dust
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "knowledge/**"
+      - "scripts/sync_knowledge.py"
+  pull_request:
+    branches: [main]
+    paths:
+      - "knowledge/**"
+      - "scripts/sync_knowledge.py"
+  workflow_dispatch:
+
+jobs:
+  sync:
+    # Pull requests from forks get no secrets: skip them instead of failing.
+    if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      # On a pull request: print what the merge would change in Dust, change nothing.
+      - name: Sync knowledge
+        run: python scripts/sync_knowledge.py
+        env:
+          DUST_API_KEY: ${{ secrets.DUST_API_KEY }}
+          DUST_WORKSPACE_ID: ${{ vars.DUST_WORKSPACE_ID }}
+          DUST_API_HOST: https://eu.dust.tt
+          DUST_SPACE_ID: vlt_bnZYn0VKfwlbhhM89Fvy        # Company Data
+          DUST_DATA_SOURCE_ID: dts_iNDjfXqmGfvM9TKPqBX9  # folder "Support KB"
+          DRY_RUN: ${{ github.event_name == 'pull_request' }}
