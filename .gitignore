@@ -1,0 +1,6 @@
+# Secrets never go in this repo: the Dust API key lives in GitHub secrets (DUST_API_KEY).
+.env
+.env.*
+*.key
+.DS_Store
+Thumbs.db
