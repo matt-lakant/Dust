@@ -1,0 +1,8 @@
+run,key,verdict,reason
+1,IDAD-105,bad draft,Asked for the data date; use the ticket creation date
+1,IDAD-103,bad draft,Asked for the data date and expected total weight; weights always sum to 100%
+1,IDAD-101,bad draft,Asked for the date range; use the month ending on the creation date
+1,IDAD-100,correct,OK to ask for the expected price return
+1,IDAD-99,bad draft,OK to ask for the ISIN; must not ask about other indices
+1,IDAD-96,correct,OK under v1 rules (v4 now sends it to a person)
+1,IDAD-79,correct,OK to ask about sign-in and the error message
