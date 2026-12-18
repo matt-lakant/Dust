@@ -1,7 +1,8 @@
 # SyncHealth agent: detects stale or missing search results (canary + ticket queue) and drafts the first messages.
 # Synced to Dust by .github/workflows/sync-agents.yml (matched by handle).
 # Not synced: the Google Drive connection and its folder selection, the tool approval levels,
-# the trigger (see reference/triggers/sync-health-canary.md) and the Sync health desk Frame.
+# the trigger (see reference/triggers/sync-health-canary.md), the Sync health desk Frame (see reference/frames/sync-health-desk.md),
+# the Sync health playbook documents (see reference/sync-health-playbook/, uploaded by hand to the Dust folder).
 agent:
   avatar_url: https://dust.tt/static/emojis/bg-green-200/wrench/1f527
   description: Checks connector sync with a Google Drive canary, lists stale or missing results tickets in IDAD, proposes an incident and drafts the first messages for approval.
@@ -113,8 +114,6 @@ instructions: |
 
   After the output above, write this run into the Sync health desk database with the computer, using the command dsbx db query health --frame fil_M3noyPuAmMQKRHkL2SSq followed by the SQL statement in double quotes. First one INSERT INTO agent_runs (id, run_at, agent, sync_status, lag_minutes, tickets_kept, incident_proposed, summary, created_at): id is 'run-' followed by the UTC time of the check, agent is 'SyncHealth', then the full status label, the lag in minutes or NULL, the number of kept tickets, 1 or 0 for the incident, a one-line summary, and the UTC time. Then one INSERT INTO agent_drafts (id, run_id, target, subject, body, created_at) per ticket draft, with target the ticket key, and one more with target 'status-page', all with the same run_id. Row inserts into these two tables only: never UPDATE, DELETE, CREATE or DROP, never another table, never publish or change the Frame. Double every single quote inside a text value. If the write fails, end with "Desk not updated:" and the error. If it works, end with "Desk updated:" followed by the run id and the number of drafts written.
 skills:
-- name: Create Frames
-  sId: frames
 - name: Sync health runbook
   sId: skl_XMbHbG7dUeKkzi9ejR1W
 spaces:
@@ -124,7 +123,7 @@ tags: []
 toolset:
 - configuration:
     mcp_server_name: jira Lakant
-  description: Read the IDAD ticket queue. Create comment only from the desk, behind approval.
+  description: Read the IDAD ticket queue. Create comment only on a ticket the user names, behind approval.
   name: jira_lakant
   type: MCP
 - configuration:
