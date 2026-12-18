@@ -1,12 +1,7 @@
-
 ---
-
 name: Sync health runbook
-
 description: Thresholds, failure modes, documented sync behaviour and message rules for stale, inconsistent or missing search results from connected sources. Used by the SyncHealth agent.
-
 ---
-
 # Sync health runbook
 
 Used by the SyncHealth agent. Covers stale, inconsistent or missing search results from connected sources.
@@ -14,13 +9,9 @@ Used by the SyncHealth agent. Covers stale, inconsistent or missing search resul
 ## Failure modes
 
 | Mode | What the customer sees | First thing to check |
-
 |---|---|---|
-
 | Stale | Recent or updated content is not returned; older content is. | Is the indexed version older than the source version, for an example document? |
-
 | Missing | A file exists in the source, or appears in the data source list, and the agent finds nothing. | Is the document in a selected folder, within the size limit, with text? Then: is it indexed at all? |
-
 | Inconsistent | The same question gives different results at different times. | Run the same search several times directly on the data source, outside an agent. Same documents each time: the variation comes from the model or the agent's query. Different documents: the index. |
 
 ## Documented sync behaviour (Dust public docs)
