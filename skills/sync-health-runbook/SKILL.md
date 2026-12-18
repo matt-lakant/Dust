@@ -49,7 +49,7 @@ Used by the SyncHealth agent. Covers stale, inconsistent or missing search resul
 
 ## Message rules
 
-The full rules, the templates and the client tier rules are in the Sync health playbook (comms guide and incident policy). In short:
+The full rules, the templates and the client tier rules are in the Support playbook (comms guide and incident policy). In short:
 
 - Every customer message and status page update is approved by a person before it is sent.
 - Say what we know, what we do not know yet, what to do and not to do, and when the next message comes.
