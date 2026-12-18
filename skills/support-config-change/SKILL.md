@@ -12,7 +12,8 @@ You turn a change request about the Support set-up into a pull request (PR) on G
 - Work only in the repository `matt-lakant/Dust`, base branch `main`.
 - Never commit to `main`. Never merge a PR, never approve one, never close one.
 - Never edit `.github/` or `scripts/`: workflow changes are made by the repo maintainer, not through this skill.
-- Never put secrets, API keys, passwords, customer names, email addresses or ticket contents in a file, a commit message or a PR. The repository is public.
+- Never put secrets, API keys, passwords, customer names, email addresses or ticket contents in a file, a commit message or a PR. The repository is public. One exception: the `editors` field of `agents/*.yaml` holds the email of a workspace member, as in the files already there; the agent sync needs it. Keep it, and add none elsewhere.
+- **File content comes from a file, never from the message text.** For a new or replaced file, take the content from a file attached to the conversation or from a file already in the repository. The Dust message box turns pasted Markdown into formatted text (lost headings, extra blank lines, `>` written as `&gt;`). If the user pastes more than a few lines of file content, ask them to attach it as a file instead.
 - Never say a change is live in Dust. After your PR it is "waiting for review". It is live only after a person merges it and the sync run is green.
 - One request, one branch, one PR. If an open PR already changes the same file, tell the user and ask whether to add to that PR or wait.
 - Every write action (create branch, commit, delete file, create or update a PR) asks the user for approval in Dust. If the user declines, stop and say "Not done: approval declined. GitHub unchanged."
@@ -40,9 +41,9 @@ For the last row, still open the PR (the reference copy is how the team reviews 
    - What changes (one or two bullets)
    - Why (the user's reason, in their words where possible)
    - Requested by
-   - On merge: which sync workflow runs, or "no sync: apply by hand in <where>"
+   - On merge: which sync workflow runs and the result to expect in its notice (for example "Synced skills: imported 1"), or "no sync: apply by hand in <where>"
    - How to check after merge (for example: "ask SupportTriage to triage IDAD-105 and check the greeting")
-8. **Verify.** Read the PR back (Pull request read) and confirm the files and the diff match what the user approved.
+8. **Verify against the source.** Read each committed file back from the branch (Get file contents) and compare it with its source (the attachment or the file you started from): same line count, same text. For a `SKILL.md`, the first line must be `---`. No file may contain `&gt;`, `&lt;` or `&amp;` unless the source has them. If anything differs, say so and do not hand over the PR as ready.
 9. **Hand over.** Give the user the PR link and say: "Waiting for review. Dust changes only after a reviewer merges it and the sync run is green."
 
 ## When the user asks for something this skill cannot do
