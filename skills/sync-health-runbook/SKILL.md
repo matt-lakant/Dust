@@ -2,6 +2,7 @@
 name: Sync health runbook
 description: Thresholds, failure modes, documented sync behaviour and message rules for stale, inconsistent or missing search results from connected sources. Used by the SyncHealth agent.
 ---
+
 # Sync health runbook
 
 Used by the SyncHealth agent. Covers stale, inconsistent or missing search results from connected sources.
@@ -25,11 +26,15 @@ Used by the SyncHealth agent. Covers stale, inconsistent or missing search resul
 
 ## Canary thresholds
 
-- Google Drive canary updated about every hour by a script.
-- Green: indexed copy up to date, or one update behind for under 15 minutes.
-- Amber: behind, lag under 2 hours.
-- Red: lag of 2 hours or more, or the canary is not found in the index.
-- If the live canary itself is older than 2 hours, the script stopped: the check proves nothing about sync.
+- Google Drive canary rewritten about every hour by a script: a time (`updated_at_utc`) and a version (`sequence`).
+- Lag: 0 when the indexed sequence equals the live sequence; otherwise the time of the check minus the live `updated_at_utc`. Never subtract the two `updated_at_utc` values.
+- Status, first match wins:
+  - UNKNOWN, tool error: a read failed.
+  - UNKNOWN, source stopped: the live canary is more than 2 hours old. The script stopped; the check proves nothing about sync.
+  - RED, missing: the canary is not in the index.
+  - GREEN: lag under 15 minutes.
+  - AMBER: lag from 15 minutes to under 2 hours.
+  - RED, stale: lag of 2 hours or more.
 
 ## When to propose an incident
 
@@ -43,6 +48,8 @@ Used by the SyncHealth agent. Covers stale, inconsistent or missing search resul
 3. For each connector named, whether the reported delay is within its documented sync interval.
 
 ## Message rules
+
+The full rules, the templates and the client tier rules are in the Sync health playbook (comms guide and incident policy). In short:
 
 - Every customer message and status page update is approved by a person before it is sent.
 - Say what we know, what we do not know yet, what to do and not to do, and when the next message comes.
