@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Push the Support KB pages in knowledge/ to the Dust folder "Support KB".
+"""Push a folder of Markdown pages to one Dust folder (by default knowledge/ to "Support KB").
 
 The repo is the source of truth:
-- every knowledge/*.md file (except README.md) is upserted as one Dust document;
+- every *.md file of KNOWLEDGE_DIR (except README.md) is upserted as one Dust document;
 - a document in the Dust folder with no matching file here is deleted.
 
 Document IDs follow the IDs Dust gave the pages when they were first uploaded by hand
@@ -14,7 +14,8 @@ Environment (set by .github/workflows/sync-knowledge.yml):
   DUST_WORKSPACE_ID   repo variable (scdFwGV42H)
   DUST_API_HOST       https://eu.dust.tt for the EU region
   DUST_SPACE_ID       space holding the folder (Company Data)
-  DUST_DATA_SOURCE_ID the folder's data source sId (Support KB)
+  DUST_DATA_SOURCE_ID the folder's data source sId
+  KNOWLEDGE_DIR       repo folder to push, relative to the repo root (default knowledge)
   DRY_RUN             "true" to print the plan without changing Dust
 """
 import json
@@ -25,7 +26,8 @@ import sys
 import urllib.error
 import urllib.request
 
-KNOWLEDGE_DIR = pathlib.Path(__file__).resolve().parent.parent / "knowledge"
+REPO_ROOT = pathlib.Path(__file__).resolve().parent.parent
+KNOWLEDGE_DIR = REPO_ROOT / (os.environ.get("KNOWLEDGE_DIR", "").strip() or "knowledge")
 
 
 def env(name):
@@ -67,7 +69,7 @@ def main():
     files = sorted(p for p in KNOWLEDGE_DIR.glob("*.md") if p.name.lower() != "readme.md")
     if not files:
         # Guard: an empty folder would delete the whole KB in Dust.
-        sys.exit("knowledge/ holds no page: refusing to sync (it would empty the Dust folder).")
+        sys.exit(f"{KNOWLEDGE_DIR.name}/ holds no page: refusing to sync (it would empty the Dust folder).")
 
     wanted = {document_id(p.name): p for p in files}
 
@@ -85,11 +87,11 @@ def main():
             )
 
     for doc_id in sorted(existing_ids - wanted.keys()):
-        print(f"delete: {doc_id} (no file in knowledge/)")
+        print(f"delete: {doc_id} (no file in {KNOWLEDGE_DIR.name}/)")
         if not DRY_RUN:
             call("DELETE", f"{BASE}/{doc_id}")
 
-    print("Dry run: Dust unchanged." if DRY_RUN else "Support KB in Dust now matches knowledge/.")
+    print("Dry run: Dust unchanged." if DRY_RUN else f"The Dust folder now matches {KNOWLEDGE_DIR.name}/.")
 
 
 if __name__ == "__main__":

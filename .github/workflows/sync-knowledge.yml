@@ -1,6 +1,7 @@
-# Pushes the Support KB pages in knowledge/ to the Dust folder "Support KB" (Company Data space).
+# Pushes the Support KB pages in knowledge/ to the Dust folder "Support KB", and the Support playbook in
+# reference/support-playbook/ to the Dust folder "Support playbook" (both in the Company Data space).
 # Dust's GitHub Action has no knowledge method, so this calls Dust's data source document API
-# (upsert and delete) through scripts/sync_knowledge.py. A page removed from knowledge/ is deleted in Dust.
+# (upsert and delete) through scripts/sync_knowledge.py. A page removed from either folder is deleted in Dust.
 name: Sync knowledge to Dust
 
 on:
@@ -8,11 +9,13 @@ on:
     branches: [main]
     paths:
       - "knowledge/**"
+      - "reference/support-playbook/**"
       - "scripts/sync_knowledge.py"
   pull_request:
     branches: [main]
     paths:
       - "knowledge/**"
+      - "reference/support-playbook/**"
       - "scripts/sync_knowledge.py"
   workflow_dispatch:
 
@@ -29,7 +32,7 @@ jobs:
           python-version: "3.12"
 
       # On a pull request: print what the merge would change in Dust, change nothing.
-      - name: Sync knowledge
+      - name: Sync knowledge (Support KB)
         run: python scripts/sync_knowledge.py
         env:
           DUST_API_KEY: ${{ secrets.DUST_API_KEY }}
@@ -37,4 +40,15 @@ jobs:
           DUST_API_HOST: https://eu.dust.tt
           DUST_SPACE_ID: vlt_bnZYn0VKfwlbhhM89Fvy        # Company Data
           DUST_DATA_SOURCE_ID: dts_iNDjfXqmGfvM9TKPqBX9  # folder "Support KB"
+          DRY_RUN: ${{ github.event_name == 'pull_request' }}
+
+      - name: Sync Support playbook
+        run: python scripts/sync_knowledge.py
+        env:
+          DUST_API_KEY: ${{ secrets.DUST_API_KEY }}
+          DUST_WORKSPACE_ID: ${{ vars.DUST_WORKSPACE_ID }}
+          DUST_API_HOST: https://eu.dust.tt
+          DUST_SPACE_ID: vlt_bnZYn0VKfwlbhhM89Fvy        # Company Data
+          DUST_DATA_SOURCE_ID: dts_bnZYn0VKfwlbhhM865DR  # folder "Support playbook"
+          KNOWLEDGE_DIR: reference/support-playbook
           DRY_RUN: ${{ github.event_name == 'pull_request' }}
