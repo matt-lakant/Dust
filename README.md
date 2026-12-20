@@ -7,6 +7,10 @@ The first workflow here is **Support triage**, with two agents:
 - **SupportTriage** triages tickets from the Jira Service Management project IDAD (lakant.io test queue): it suggests a request type, rates its confidence, drafts a reply or hands off to a person, and builds a "Support desk" app with Send reply and Route buttons. Every Jira write needs a person's approval in Dust.
 - **SupportConfig** lets anyone on the support team change the Support set-up from Dust: they describe the change, SupportConfig opens a pull request here, a reviewer merges it, and the sync workflows apply it to Dust.
 
+A second workflow, **Sync alerts**, has one agent:
+
+- **SyncAlert** (Exercise 4 of the Dust take-home) wakes on a Datadog connector alert through a webhook, scopes the problem from the logs, checks Statuspage, and drafts the incident for a person to approve. Review Frame: `reference/frames/sync-alert-review.md`.
+
 ## Guides
 
 - [docs/support-triage.md](docs/support-triage.md): how SupportTriage works and how to triage tickets with it.
@@ -19,6 +23,7 @@ The first workflow here is **Support triage**, with two agents:
 agents/
   agent-support-triage.yaml   SupportTriage: instructions, model, tools, knowledge, skills (synced)
   agent-support-config.yaml   SupportConfig: opens PRs on this repo (synced)
+  agent-sync-alert.yaml       SyncAlert: Datadog alert to Statuspage incident (synced)
 skills/
   support-config-change/      skill used by SupportConfig (synced)
 knowledge/                    the 4 Support KB pages (synced, deletions included)

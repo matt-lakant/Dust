@@ -1,0 +1,16 @@
+{
+  "_comment": "Custom payload set in Datadog > Integrations > Webhooks, for the connector-errors monitor. $VARIABLES are Datadog template variables (verify names against Datadog's webhook docs). connector, error_code, error_count and the window come from the monitor's own message and tags, written by us when the monitor is set up.",
+  "source": "datadog",
+  "alert_id": "$ALERT_ID",
+  "alert_title": "$EVENT_TITLE",
+  "alert_transition": "$ALERT_TRANSITION",
+  "alert_priority": "$ALERT_PRIORITY",
+  "date": "$DATE",
+  "tags": "$TAGS",
+  "connector": "{{connector.name}}",
+  "error_code": "{{error_code.name}}",
+  "error_summary": "$EVENT_MSG",
+  "error_count": "{{value}}",
+  "window_minutes": 15,
+  "link": "$LINK"
+}
