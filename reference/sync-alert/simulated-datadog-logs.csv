@@ -1,0 +1,151 @@
+timestamp,service,status,connector,workspace_id,error_code,message,source
+2026-12-21T07:30:00Z,connectors,info,confluence,ws_e5b1,,sync completed,SIMULATED
+2026-12-21T07:30:43Z,connectors,info,notion,ws_u2f3,,sync completed,SIMULATED
+2026-12-21T07:32:00Z,connectors,info,notion,ws_t9e0,,sync completed,SIMULATED
+2026-12-21T07:32:45Z,connectors,info,github,ws_q3b4,,sync completed,SIMULATED
+2026-12-21T07:33:30Z,connectors,info,sharepoint,ws_q3b4,,sync completed,SIMULATED
+2026-12-21T07:34:46Z,connectors,info,notion,ws_h3c7,,sync completed,SIMULATED
+2026-12-21T07:36:03Z,connectors,info,notion,ws_v4a5,,sync completed,SIMULATED
+2026-12-21T07:36:46Z,connectors,info,slack,ws_b72c,,sync completed,SIMULATED
+2026-12-21T07:37:34Z,connectors,info,confluence,ws_q3b4,,sync completed,SIMULATED
+2026-12-21T07:38:21Z,connectors,info,sharepoint,ws_k2b8,,sync completed,SIMULATED
+2026-12-21T07:39:44Z,connectors,info,slack,ws_d4aa,,sync completed,SIMULATED
+2026-12-21T07:41:04Z,connectors,info,slack,ws_n4d9,,sync completed,SIMULATED
+2026-12-21T07:42:29Z,connectors,info,notion,ws_v4a5,,sync completed,SIMULATED
+2026-12-21T07:43:22Z,connectors,info,github,ws_u2f3,,sync completed,SIMULATED
+2026-12-21T07:44:22Z,connectors,info,github,ws_v4a5,,sync completed,SIMULATED
+2026-12-21T07:45:25Z,connectors,info,confluence,ws_h3c7,,sync completed,SIMULATED
+2026-12-21T07:46:49Z,connectors,info,slack,ws_c09e,,sync completed,SIMULATED
+2026-12-21T07:48:02Z,connectors,info,github,ws_m7f1,,sync completed,SIMULATED
+2026-12-21T07:49:00Z,connectors,info,sharepoint,ws_c09e,,sync completed,SIMULATED
+2026-12-21T07:50:06Z,connectors,info,slack,ws_m7f1,,sync completed,SIMULATED
+2026-12-21T07:51:17Z,connectors,info,github,ws_b72c,,sync completed,SIMULATED
+2026-12-21T07:52:01Z,connectors,info,sharepoint,ws_v4a5,,sync completed,SIMULATED
+2026-12-21T07:53:01Z,connectors,info,confluence,ws_n4d9,,sync completed,SIMULATED
+2026-12-21T07:54:18Z,connectors,info,github,ws_c09e,,sync completed,SIMULATED
+2026-12-21T07:55:15Z,connectors,info,github,ws_c09e,,sync completed,SIMULATED
+2026-12-21T07:56:39Z,connectors,info,confluence,ws_v4a5,,sync completed,SIMULATED
+2026-12-21T07:57:47Z,connectors,info,confluence,ws_p1a2,,sync completed,SIMULATED
+2026-12-21T07:58:49Z,connectors,info,notion,ws_r5c6,,sync completed,SIMULATED
+2026-12-21T08:00:08Z,connectors,info,notion,ws_s7d8,,sync completed,SIMULATED
+2026-12-21T08:01:37Z,connectors,info,confluence,ws_e5b1,,sync completed,SIMULATED
+2026-12-21T08:02:42Z,connectors,info,github,ws_s7d8,,sync completed,SIMULATED
+2026-12-21T08:03:50Z,connectors,info,github,ws_u2f3,,sync completed,SIMULATED
+2026-12-21T08:04:38Z,connectors,info,github,ws_u2f3,,sync completed,SIMULATED
+2026-12-21T08:05:44Z,connectors,info,confluence,ws_p1a2,,sync completed,SIMULATED
+2026-12-21T08:06:33Z,connectors,info,notion,ws_f610,,sync completed,SIMULATED
+2026-12-21T08:07:55Z,connectors,info,slack,ws_a1f3,,sync completed,SIMULATED
+2026-12-21T08:09:12Z,connectors,info,slack,ws_j9e4,,sync completed,SIMULATED
+2026-12-21T08:10:01Z,connectors,info,github,ws_u2f3,,sync completed,SIMULATED
+2026-12-21T08:11:17Z,connectors,info,confluence,ws_e5b1,,sync completed,SIMULATED
+2026-12-21T08:12:29Z,connectors,info,sharepoint,ws_b72c,,sync completed,SIMULATED
+2026-12-21T08:13:58Z,connectors,info,google_drive,ws_u2f3,,sync completed,SIMULATED
+2026-12-21T08:15:03Z,connectors,info,github,ws_d4aa,,sync completed,SIMULATED
+2026-12-21T08:16:08Z,connectors,info,notion,ws_g8d2,,sync completed,SIMULATED
+2026-12-21T08:17:01Z,connectors,info,github,ws_f610,,sync completed,SIMULATED
+2026-12-21T08:18:19Z,connectors,info,notion,ws_d4aa,,sync completed,SIMULATED
+2026-12-21T08:18:22Z,connectors,warn,slack,ws_u2f3,timeout,sync retry scheduled after upstream timeout,SIMULATED
+2026-12-21T08:19:05Z,connectors,info,confluence,ws_w6b7,,sync completed,SIMULATED
+2026-12-21T08:19:08Z,connectors,warn,slack,ws_w6b7,timeout,sync retry scheduled after upstream timeout,SIMULATED
+2026-12-21T08:20:09Z,connectors,info,slack,ws_j9e4,,sync completed,SIMULATED
+2026-12-21T08:21:27Z,connectors,info,confluence,ws_s7d8,,sync completed,SIMULATED
+2026-12-21T08:22:38Z,connectors,info,github,ws_s7d8,,sync completed,SIMULATED
+2026-12-21T08:23:23Z,connectors,info,slack,ws_d4aa,,sync completed,SIMULATED
+2026-12-21T08:24:50Z,connectors,info,confluence,ws_s7d8,,sync completed,SIMULATED
+2026-12-21T08:25:40Z,connectors,info,sharepoint,ws_a1f3,,sync completed,SIMULATED
+2026-12-21T08:26:53Z,connectors,info,confluence,ws_e5b1,,sync completed,SIMULATED
+2026-12-21T08:27:34Z,connectors,info,sharepoint,ws_k2b8,,sync completed,SIMULATED
+2026-12-21T08:28:19Z,connectors,info,google_drive,ws_j9e4,,sync completed,SIMULATED
+2026-12-21T08:29:09Z,connectors,info,confluence,ws_h3c7,,sync completed,SIMULATED
+2026-12-21T08:30:38Z,connectors,info,sharepoint,ws_m7f1,,sync completed,SIMULATED
+2026-12-21T08:31:57Z,connectors,info,slack,ws_h3c7,,sync completed,SIMULATED
+2026-12-21T08:33:24Z,connectors,info,slack,ws_g8d2,,sync completed,SIMULATED
+2026-12-21T08:34:26Z,connectors,info,google_drive,ws_a1f3,,sync completed,SIMULATED
+2026-12-21T08:35:56Z,connectors,info,confluence,ws_s7d8,,sync completed,SIMULATED
+2026-12-21T08:37:20Z,connectors,info,sharepoint,ws_n4d9,,sync completed,SIMULATED
+2026-12-21T08:38:46Z,connectors,info,confluence,ws_n4d9,,sync completed,SIMULATED
+2026-12-21T08:39:32Z,connectors,info,slack,ws_s7d8,,sync completed,SIMULATED
+2026-12-21T08:40:25Z,connectors,info,github,ws_w6b7,,sync completed,SIMULATED
+2026-12-21T08:41:44Z,connectors,info,notion,ws_s7d8,,sync completed,SIMULATED
+2026-12-21T08:42:00Z,connectors,error,google_drive,ws_a1f3,429,"Google Drive API returned 429 rateLimitExceeded; sync job failed, documents not updated",SIMULATED
+2026-12-21T08:42:20Z,connectors,error,google_drive,ws_c09e,429,"Google Drive API returned 429 rateLimitExceeded; sync job failed, documents not updated",SIMULATED
+2026-12-21T08:42:30Z,connectors,error,google_drive,ws_c09e,429,"Google Drive API returned 429 rateLimitExceeded; sync job failed, documents not updated",SIMULATED
+2026-12-21T08:42:45Z,connectors,error,google_drive,ws_k2b8,429,"Google Drive API returned 429 rateLimitExceeded; sync job failed, documents not updated",SIMULATED
+2026-12-21T08:42:46Z,connectors,info,google_drive,ws_c09e,,sync completed,SIMULATED
+2026-12-21T08:43:04Z,connectors,error,google_drive,ws_b72c,429,"Google Drive API returned 429 rateLimitExceeded; sync job failed, documents not updated",SIMULATED
+2026-12-21T08:43:20Z,connectors,error,google_drive,ws_a1f3,429,"Google Drive API returned 429 rateLimitExceeded; sync job failed, documents not updated",SIMULATED
+2026-12-21T08:43:33Z,connectors,info,github,ws_g8d2,,sync completed,SIMULATED
+2026-12-21T08:43:33Z,connectors,error,google_drive,ws_m7f1,429,"Google Drive API returned 429 rateLimitExceeded; sync job failed, documents not updated",SIMULATED
+2026-12-21T08:43:49Z,connectors,error,google_drive,ws_j9e4,429,"Google Drive API returned 429 rateLimitExceeded; sync job failed, documents not updated",SIMULATED
+2026-12-21T08:44:05Z,connectors,error,google_drive,ws_h3c7,429,"Google Drive API returned 429 rateLimitExceeded; sync job failed, documents not updated",SIMULATED
+2026-12-21T08:44:24Z,connectors,info,github,ws_m7f1,,sync completed,SIMULATED
+2026-12-21T08:44:25Z,connectors,error,google_drive,ws_b72c,429,"Google Drive API returned 429 rateLimitExceeded; sync job failed, documents not updated",SIMULATED
+2026-12-21T08:44:41Z,connectors,error,google_drive,ws_a1f3,429,"Google Drive API returned 429 rateLimitExceeded; sync job failed, documents not updated",SIMULATED
+2026-12-21T08:44:52Z,connectors,error,google_drive,ws_d4aa,429,"Google Drive API returned 429 rateLimitExceeded; sync job failed, documents not updated",SIMULATED
+2026-12-21T08:45:04Z,connectors,error,google_drive,ws_a1f3,429,"Google Drive API returned 429 rateLimitExceeded; sync job failed, documents not updated",SIMULATED
+2026-12-21T08:45:24Z,connectors,error,google_drive,ws_b72c,429,"Google Drive API returned 429 rateLimitExceeded; sync job failed, documents not updated",SIMULATED
+2026-12-21T08:45:40Z,connectors,error,google_drive,ws_h3c7,429,"Google Drive API returned 429 rateLimitExceeded; sync job failed, documents not updated",SIMULATED
+2026-12-21T08:45:50Z,connectors,info,github,ws_r5c6,,sync completed,SIMULATED
+2026-12-21T08:45:56Z,connectors,error,google_drive,ws_a1f3,429,"Google Drive API returned 429 rateLimitExceeded; sync job failed, documents not updated",SIMULATED
+2026-12-21T08:46:16Z,connectors,error,google_drive,ws_b72c,429,"Google Drive API returned 429 rateLimitExceeded; sync job failed, documents not updated",SIMULATED
+2026-12-21T08:46:31Z,connectors,error,google_drive,ws_f610,429,"Google Drive API returned 429 rateLimitExceeded; sync job failed, documents not updated",SIMULATED
+2026-12-21T08:46:35Z,connectors,info,google_drive,ws_f610,,sync completed,SIMULATED
+2026-12-21T08:46:48Z,connectors,error,google_drive,ws_j9e4,429,"Google Drive API returned 429 rateLimitExceeded; sync job failed, documents not updated",SIMULATED
+2026-12-21T08:47:05Z,connectors,error,google_drive,ws_j9e4,429,"Google Drive API returned 429 rateLimitExceeded; sync job failed, documents not updated",SIMULATED
+2026-12-21T08:47:16Z,connectors,error,google_drive,ws_n4d9,429,"Google Drive API returned 429 rateLimitExceeded; sync job failed, documents not updated",SIMULATED
+2026-12-21T08:47:23Z,connectors,info,notion,ws_e5b1,,sync completed,SIMULATED
+2026-12-21T08:47:28Z,connectors,error,google_drive,ws_h3c7,429,"Google Drive API returned 429 rateLimitExceeded; sync job failed, documents not updated",SIMULATED
+2026-12-21T08:47:44Z,connectors,error,google_drive,ws_j9e4,429,"Google Drive API returned 429 rateLimitExceeded; sync job failed, documents not updated",SIMULATED
+2026-12-21T08:48:04Z,connectors,error,google_drive,ws_h3c7,429,"Google Drive API returned 429 rateLimitExceeded; sync job failed, documents not updated",SIMULATED
+2026-12-21T08:48:20Z,connectors,error,google_drive,ws_d4aa,429,"Google Drive API returned 429 rateLimitExceeded; sync job failed, documents not updated",SIMULATED
+2026-12-21T08:48:32Z,connectors,info,google_drive,ws_e5b1,,sync completed,SIMULATED
+2026-12-21T08:48:39Z,connectors,error,google_drive,ws_j9e4,429,"Google Drive API returned 429 rateLimitExceeded; sync job failed, documents not updated",SIMULATED
+2026-12-21T08:48:51Z,connectors,error,google_drive,ws_j9e4,429,"Google Drive API returned 429 rateLimitExceeded; sync job failed, documents not updated",SIMULATED
+2026-12-21T08:49:02Z,connectors,error,google_drive,ws_h3c7,429,"Google Drive API returned 429 rateLimitExceeded; sync job failed, documents not updated",SIMULATED
+2026-12-21T08:49:12Z,connectors,error,google_drive,ws_g8d2,429,"Google Drive API returned 429 rateLimitExceeded; sync job failed, documents not updated",SIMULATED
+2026-12-21T08:49:21Z,connectors,error,google_drive,ws_g8d2,429,"Google Drive API returned 429 rateLimitExceeded; sync job failed, documents not updated",SIMULATED
+2026-12-21T08:49:36Z,connectors,error,google_drive,ws_f610,429,"Google Drive API returned 429 rateLimitExceeded; sync job failed, documents not updated",SIMULATED
+2026-12-21T08:49:45Z,connectors,error,google_drive,ws_m7f1,429,"Google Drive API returned 429 rateLimitExceeded; sync job failed, documents not updated",SIMULATED
+2026-12-21T08:49:50Z,connectors,info,github,ws_n4d9,,sync completed,SIMULATED
+2026-12-21T08:49:56Z,connectors,error,google_drive,ws_g8d2,429,"Google Drive API returned 429 rateLimitExceeded; sync job failed, documents not updated",SIMULATED
+2026-12-21T08:50:05Z,connectors,error,google_drive,ws_d4aa,429,"Google Drive API returned 429 rateLimitExceeded; sync job failed, documents not updated",SIMULATED
+2026-12-21T08:50:23Z,connectors,error,google_drive,ws_e5b1,429,"Google Drive API returned 429 rateLimitExceeded; sync job failed, documents not updated",SIMULATED
+2026-12-21T08:50:43Z,connectors,error,google_drive,ws_b72c,429,"Google Drive API returned 429 rateLimitExceeded; sync job failed, documents not updated",SIMULATED
+2026-12-21T08:51:03Z,connectors,error,google_drive,ws_c09e,429,"Google Drive API returned 429 rateLimitExceeded; sync job failed, documents not updated",SIMULATED
+2026-12-21T08:51:05Z,connectors,info,slack,ws_a1f3,,sync completed,SIMULATED
+2026-12-21T08:51:08Z,connectors,warn,notion,ws_t9e0,timeout,sync retry scheduled after upstream timeout,SIMULATED
+2026-12-21T08:51:22Z,connectors,error,google_drive,ws_m7f1,429,"Google Drive API returned 429 rateLimitExceeded; sync job failed, documents not updated",SIMULATED
+2026-12-21T08:51:40Z,connectors,error,google_drive,ws_f610,429,"Google Drive API returned 429 rateLimitExceeded; sync job failed, documents not updated",SIMULATED
+2026-12-21T08:51:50Z,connectors,error,google_drive,ws_e5b1,429,"Google Drive API returned 429 rateLimitExceeded; sync job failed, documents not updated",SIMULATED
+2026-12-21T08:52:00Z,connectors,error,google_drive,ws_h3c7,429,"Google Drive API returned 429 rateLimitExceeded; sync job failed, documents not updated",SIMULATED
+2026-12-21T08:52:11Z,connectors,error,google_drive,ws_n4d9,429,"Google Drive API returned 429 rateLimitExceeded; sync job failed, documents not updated",SIMULATED
+2026-12-21T08:52:20Z,connectors,error,google_drive,ws_g8d2,429,"Google Drive API returned 429 rateLimitExceeded; sync job failed, documents not updated",SIMULATED
+2026-12-21T08:52:32Z,connectors,info,slack,ws_q3b4,,sync completed,SIMULATED
+2026-12-21T08:52:35Z,connectors,error,google_drive,ws_c09e,429,"Google Drive API returned 429 rateLimitExceeded; sync job failed, documents not updated",SIMULATED
+2026-12-21T08:52:53Z,connectors,error,google_drive,ws_d4aa,429,"Google Drive API returned 429 rateLimitExceeded; sync job failed, documents not updated",SIMULATED
+2026-12-21T08:53:03Z,connectors,error,google_drive,ws_n4d9,429,"Google Drive API returned 429 rateLimitExceeded; sync job failed, documents not updated",SIMULATED
+2026-12-21T08:53:17Z,connectors,error,google_drive,ws_j9e4,429,"Google Drive API returned 429 rateLimitExceeded; sync job failed, documents not updated",SIMULATED
+2026-12-21T08:53:24Z,connectors,info,slack,ws_a1f3,,sync completed,SIMULATED
+2026-12-21T08:53:31Z,connectors,error,google_drive,ws_f610,429,"Google Drive API returned 429 rateLimitExceeded; sync job failed, documents not updated",SIMULATED
+2026-12-21T08:53:45Z,connectors,error,google_drive,ws_d4aa,429,"Google Drive API returned 429 rateLimitExceeded; sync job failed, documents not updated",SIMULATED
+2026-12-21T08:53:58Z,connectors,error,google_drive,ws_f610,429,"Google Drive API returned 429 rateLimitExceeded; sync job failed, documents not updated",SIMULATED
+2026-12-21T08:54:07Z,connectors,error,google_drive,ws_n4d9,429,"Google Drive API returned 429 rateLimitExceeded; sync job failed, documents not updated",SIMULATED
+2026-12-21T08:54:20Z,connectors,error,google_drive,ws_a1f3,429,"Google Drive API returned 429 rateLimitExceeded; sync job failed, documents not updated",SIMULATED
+2026-12-21T08:54:22Z,connectors,info,sharepoint,ws_h3c7,,sync completed,SIMULATED
+2026-12-21T08:54:33Z,connectors,error,google_drive,ws_j9e4,429,"Google Drive API returned 429 rateLimitExceeded; sync job failed, documents not updated",SIMULATED
+2026-12-21T08:54:48Z,connectors,error,google_drive,ws_h3c7,429,"Google Drive API returned 429 rateLimitExceeded; sync job failed, documents not updated",SIMULATED
+2026-12-21T08:55:07Z,connectors,error,google_drive,ws_a1f3,429,"Google Drive API returned 429 rateLimitExceeded; sync job failed, documents not updated",SIMULATED
+2026-12-21T08:55:21Z,connectors,error,google_drive,ws_f610,429,"Google Drive API returned 429 rateLimitExceeded; sync job failed, documents not updated",SIMULATED
+2026-12-21T08:55:22Z,connectors,info,confluence,ws_u2f3,,sync completed,SIMULATED
+2026-12-21T08:55:37Z,connectors,error,google_drive,ws_k2b8,429,"Google Drive API returned 429 rateLimitExceeded; sync job failed, documents not updated",SIMULATED
+2026-12-21T08:55:49Z,connectors,error,google_drive,ws_j9e4,429,"Google Drive API returned 429 rateLimitExceeded; sync job failed, documents not updated",SIMULATED
+2026-12-21T08:55:58Z,connectors,error,google_drive,ws_b72c,429,"Google Drive API returned 429 rateLimitExceeded; sync job failed, documents not updated",SIMULATED
+2026-12-21T08:56:10Z,connectors,info,notion,ws_n4d9,,sync completed,SIMULATED
+2026-12-21T08:56:18Z,connectors,error,google_drive,ws_d4aa,429,"Google Drive API returned 429 rateLimitExceeded; sync job failed, documents not updated",SIMULATED
+2026-12-21T08:56:27Z,connectors,error,google_drive,ws_b72c,429,"Google Drive API returned 429 rateLimitExceeded; sync job failed, documents not updated",SIMULATED
+2026-12-21T08:56:39Z,connectors,error,google_drive,ws_e5b1,429,"Google Drive API returned 429 rateLimitExceeded; sync job failed, documents not updated",SIMULATED
+2026-12-21T08:56:47Z,connectors,error,google_drive,ws_c09e,429,"Google Drive API returned 429 rateLimitExceeded; sync job failed, documents not updated",SIMULATED
+2026-12-21T08:56:59Z,connectors,error,google_drive,ws_c09e,429,"Google Drive API returned 429 rateLimitExceeded; sync job failed, documents not updated",SIMULATED
+2026-12-21T08:57:32Z,connectors,info,sharepoint,ws_t9e0,,sync completed,SIMULATED
+2026-12-21T08:58:44Z,connectors,info,slack,ws_u2f3,,sync completed,SIMULATED
+2026-12-21T08:59:56Z,connectors,info,notion,ws_r5c6,,sync completed,SIMULATED

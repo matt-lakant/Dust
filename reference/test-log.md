@@ -174,3 +174,15 @@ Open points from run 6:
 - Each knowledge run re-uploads all 4 pages, changed or not. Fine at 4 pages; skip unchanged pages if the KB grows.
 - `main` has no branch protection (needs a paid GitHub plan for a private repo): the PR rule is a convention. SupportConfig cannot merge (action off).
 - Not synced, by design or by Dust's API: tool approval levels, triggers, Frames, Jira request types, archiving agents or skills.
+
+## 2026-12-20: SyncAlert (Exercise 4)
+
+Agent built in Dust, then exported here (`agents/agent-sync-alert.yaml`). Trigger: custom webhook, sent from Postman with `reference/sync-alert/alert-payload.json`.
+
+| Run | Result |
+|---|---|
+| 17:51 | Webhook received; run refused: workspace out of credits. Credits added by Matt. |
+| 17:55 (instructions v1) | Scope correct (64 errors, 12 workspaces, 08:42:00 to 08:56:59 UTC, no other connector). Fixed its own timestamp query. Misses: name used the connector id ("google_drive: delayed sync"), approval prompt summarised the body, impact minor instead of major, kept working after approval. Approved to test posting; incident posted, then resolved by hand. |
+| 18:06 (instructions v2) | All fixes held: "Google Drive: delayed sync", major impact, full body shown before approval, stopped after posting with the link. 45 seconds, one approval. Incident left open on the demo page for the review. |
+
+Changes after the runs: display-name mapping, explicit impact step, full draft before approval, stop after posting, timestamp format in the table description (v2); "Before calling Create incident" wording and model pinned to GPT 5.6 Luna, high reasoning, the model the Standard tier used in both runs (v3).

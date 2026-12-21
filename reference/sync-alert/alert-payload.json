@@ -1,0 +1,17 @@
+{
+  "_comment": "SIMULATED. Body sent from Postman to the agent's Dust custom webhook. Mirrors the Datadog webhook template below, with the variables filled in. Values match CORNET_Dust_Take-home_Ex4_simulated_datadog_logs.csv.",
+  "source": "datadog",
+  "alert_id": "1234567",
+  "alert_title": "[Triggered] Connector sync errors high on google_drive",
+  "alert_transition": "Triggered",
+  "alert_priority": "P2",
+  "date": "2026-12-21T08:57:00Z",
+  "tags": "service:connectors,connector:google_drive",
+  "connector": "google_drive",
+  "error_code": "429",
+  "error_summary": "Google Drive API returned 429 rateLimitExceeded; sync jobs failing",
+  "error_count": 64,
+  "window_start": "2026-12-21T08:42:00Z",
+  "window_end": "2026-12-21T08:57:00Z",
+  "link": "https://app.datadoghq.eu/monitors/1234567"
+}
