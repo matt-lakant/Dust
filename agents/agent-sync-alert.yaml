@@ -9,7 +9,7 @@ agent:
   description: Wakes on a Datadog connector alert, scopes it from the logs, drafts the Statuspage incident for approval.
   handle: SyncAlert
   max_steps_per_run: 64
-  scope: hidden
+  scope: visible
   visualization_enabled: false
 editors:
 - matt.cornet@lakant.com
